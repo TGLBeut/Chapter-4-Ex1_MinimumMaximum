@@ -9,19 +9,7 @@ using namespace std;
 
 int main()
 {
-	int num1, num2, minimum, maximum;
-	cout << "Enter two Numbers: ";
-
-	//chain the content below
 
 
-
-	cin >> num1 >> num2;
-	minimum = (num1 < num2) ? num1 : num2;
-	maximum = (num1 > num2) ? num1 : num2;
-	cout << "The minimum is: " << minimum << endl;
-	cout << "The maximum is: " << maximum << endl;
-	return 0;
 }
-
 
